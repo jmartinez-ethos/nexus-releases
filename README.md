@@ -15,9 +15,22 @@ That link opens the newest release. Its page has a download link for each kind o
 **Not sure which Mac you have?** Apple menu → About This Mac. If "Chip" says *Apple M…*, use the Apple chip download.
 
 ## Opening it the first time
+Norbit isn't from the App Store or Microsoft Store yet, so your computer asks you to confirm the first time you open it. You only do this once: updates install without it.
 
-- **Mac:** open the downloaded file and drag Norbit into Applications. If macOS says it can't be opened, go to System Settings → Privacy & Security → **Open Anyway**.
-- **Windows:** run the downloaded file. If SmartScreen warns you, click **More info → Run anyway**.
+### Mac
+1. Open the downloaded file and drag **Norbit** into **Applications**.
+2. Open Norbit. macOS says *"Norbit" Not Opened: Apple could not verify "Norbit" is free of malware…*. Click **Done** (not Move to Trash).
+3. Open **System Settings → Privacy & Security** and scroll down to *"Norbit" was blocked to protect your Mac*. Click **Open Anyway**, enter your Mac password, then click **Open**.
+
+If there's no **Open Anyway** button, open **Terminal**, paste this line and press Return, then open Norbit again:
+```
+xattr -dr com.apple.quarantine /Applications/Norbit.app
+```
+
+### Windows
+1. Run the downloaded file.
+2. If *Windows protected your PC* appears, click **More info → Run anyway**.
+
 
 ## Connecting Azure DevOps
 Norbit shows your Azure DevOps work items and sends feedback through your own Azure DevOps account. To connect it:
