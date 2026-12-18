@@ -19,6 +19,18 @@ That link opens the newest release. Its page has a download link for each kind o
 - **Mac:** open the downloaded file and drag Norbit into Applications. If macOS says it can't be opened, go to System Settings → Privacy & Security → **Open Anyway**.
 - **Windows:** run the downloaded file. If SmartScreen warns you, click **More info → Run anyway**.
 
+## Connecting Azure DevOps
+Norbit shows your Azure DevOps work items and sends feedback through your own Azure DevOps account. To connect it:
+1. In Azure DevOps, click **User settings** (the person icon with a gear, top right) → **Personal access tokens** → **New Token**.
+2. **Name:** Norbit. **Organization:** ethosgroup. **Expiration:** pick a date far ahead. When the token expires, Norbit stops reaching Azure DevOps until you make a new token.
+3. **Scopes:** choose **Custom defined** (not Full access) and tick:
+   - **Work Items: Read & write** (needed to send feedback)
+   - **Project and Team: Read**: click **Show all scopes** to find it
+4. Click **Create** and copy the token. Azure DevOps shows it only once.
+5. In Norbit, go to **Settings → Azure DevOps**, paste it under **Personal access token** and click **Save token**.
+
+Already set up a token with only **Read** for Work Items? Edit it in Azure DevOps, change Work Items to **Read & write**, and save. The same token keeps working, so you don't need to paste it again.
+
 ## Updates
 
 Already have Norbit? You don't need to download anything: the app updates itself.
